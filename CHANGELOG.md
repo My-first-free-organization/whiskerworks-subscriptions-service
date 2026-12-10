@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- subscriptions improvements batch 3
+## Sprint 5025 (2026-12-10 12:06)
+- tunnel: loyalty service hardening
+- Retry policy aligned with platform defaults
